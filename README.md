@@ -52,11 +52,11 @@ C# ve Windows Forms kullanılarak geliştirilen TCP/IP tabanlı istemci-sunucu s
 
 ### Karşılıklı Mesajlaşma
 
-![Mesajlaşma](screenshots/mesajlasma.png)
+![Mesajlaşma](YMH219-ChatApp/screenshots/mesajlasma.png)
 
 ### Bağlantının Kesilmesi
 
-![Bağlantı Kesildi](screenshots/baglanti-kesildi.png)
+![Bağlantı Kesildi](YMH219-ChatApp/screenshots/baglanti-kesildi.png)
 
 ## 📌 Bilinen Sınırlamalar ve Geliştirme Notları
 
