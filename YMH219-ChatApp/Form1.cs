@@ -201,7 +201,11 @@ namespace YMH219_ChatApp
                 while ((message =
                     await clientReader.ReadLineAsync()) != null)
                 {
-                    AddLog(message);
+                    if (client == null || !client.Connected)
+                    {
+                        AddLog(message);
+                    }
+
                     await BroadcastAsync(message);
                 }
             }
